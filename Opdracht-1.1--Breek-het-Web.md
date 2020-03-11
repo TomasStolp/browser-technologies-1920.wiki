@@ -7,6 +7,22 @@ Localstorage is een Javascript object waarin je data kunt opslaan die eigenlijk 
 De manier waarop velen waaronder wij in de minor localstorage inzetten is niet helemaal waarvoor het eigenlijk bedoelt is. We vinden het heerlijk, het idee dat we er allerlei data in kunnen stoppen wat vervolgens goed toegankelijk is.
 Maar het is door een bepaalde reden in het leven geroepen en zonder een goed begrip van localstorage ( en eigenlijk met zoveel dingen op het web ) kan dit al snel foutief worden ingezet. En ik denk dat we daar ook "kritisch" naar moeten blijven kijken.
 
+## Tools
+
+## Tijd voor een test
+Wat gebeurt er als ik webstorage compleet uitschakel bij een aantal websites? Hoe verandert dat mijn gebruikerservaring?
+
+Ik heb geprobeerd om bij 9292 te kijken wat voor data zij verzamelen in de localstorage en hoe zich dat verhoudt tot session storage en cookie storage. Wat mij opviel is dat zij heel weinig met localstorage doen. Zij slaan bijv. de informatie op over geaccepteerde cookies en de configuratie van de cookies (bijv. alleen functioneel of dergelijke).
+
+
 
 
 ## Kleur uitzetten & kleurenblindheid instellen
+
+## Tools
+Voor deze feature heb ik gekeken naar
+
+## Test 
+### Tesla.com
+### 9292
+9292 had een verrassende feature die ik niet eerder had gezien. Zij hebben namelijk bovenaan de pagina een knop die de contrast van alle elementen op de website vergroot. 
