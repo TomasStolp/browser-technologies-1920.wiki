@@ -2,7 +2,7 @@ Schrijf een Readme met:
 een beschrijving van alle features die je hebt getest
 
 ## Vooraf
-Ik heb mijn PWA project onder de loep genomen omdat WAFS natuurlijk totaal client-side draait, dus daar gaan we al de mist in. En het Oba prototype wat ik samen met Ramon en Lennart heb gemaakt, draait nog niet in een webomgeving omdat we bezig zijn geweest met de voice assistent.
+Ik heb mijn PWA project onder de loep genomen omdat WAFS natuurlijk totaal client-side draait, dus daar gaan we al de mist in. En het Oba prototype wat ik samen met Ramon en Lennart heb gemaakt, draait nog niet in een web-omgeving omdat we bezig zijn geweest met de voice assistent.
 
 ## Features
 
@@ -10,6 +10,12 @@ Ik heb mijn PWA project onder de loep genomen omdat WAFS natuurlijk totaal clien
 Qua contrast waren er geen errors als ik de site testte met [checkmycolours.com](checkmycolours.com)
 ### Javascript uitzetten
 De core functionaliteit werkt zonder javascript.
+
+### Localstorage uitzetten
+### Custom Fonts
+### Geen muis
+Navigatie zonder muis gaat lastig want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook.
+### 
 
 ### een beschrijving van de Devices en browsers waar je op hebt getest
 IE11
