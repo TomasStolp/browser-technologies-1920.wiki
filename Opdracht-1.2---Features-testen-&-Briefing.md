@@ -47,7 +47,7 @@ Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met F
 ### Chrome
 
 #### Muis / trackpad werkt niet?
-Het gaat aardig goed volgens mij. Maar ik meer onderzoek willen doen naar "Skip to meaningfull content". Want ik zou alsnog helemaal gek worden als zo'n screenreader echt alles gaat opnoemen. Ik moet zeggen dat het allemaal aardig gaat, maar het kan zeker beter. Alt tags en dergelijke heb ik toegevoegd. Ik maak voor waarschijnlijk 90% gebruik van semantische HTML. Alleen om een echt een experience neer te kunnen zetten voor iemand die blind, slechtziend of iets dergelijks is zou ik het echt moeten testen en nader moeten onderzoeken.
+Het gaat aardig goed volgens mij. Maar ik meer onderzoek willen doen naar "Skip to meaningfull content".
 
 #### Slow 3G 
 Met een trage verbinding heb ik het probleem dat mijn afbeeldingen allemaal verwijzen naar een externe source. De client moet dus alsnog voor elke afbeeldingen een get request doen onderwater. Nou heb ik een een soort preload skeleton layout gemaakt tegen image reflow en om de gebruiker feedback te geven over het feit dat er iets aan gaat komen.
@@ -70,8 +70,9 @@ Ik had ergens het idee dat Opera totaal op zijn plaat zou gaan met mijn website.
 Alles werkt, maar ik moet een verbeterslag maken in mijn CSS voor op zo'n klein klein klein device.
 
 ### Screenreader Windows
-De screenreader op windows las netjes de
+Zoals ik al eerder zei, ik wil onderzoek gaan doen naar "skip to meaningfull content".
+Want ik zou alsnog helemaal gek worden als zo'n screenreader echt alles gaat opnoemen. Ik moet zeggen dat het allemaal aardig gaat, maar het kan zeker beter. Alt tags en dergelijke heb ik toegevoegd. Ik maak voor waarschijnlijk 90% gebruik van semantische HTML. Alleen om een echt een experience neer te kunnen zetten voor iemand die blind, slechtziend of iets dergelijks is zou ik het echt moeten testen en nader moeten onderzoeken.
 
-een beschrijving van de screenreader test
-beschrijf hoe je de problemen hebt opgelost, of hoe je dit zou oplossen (met todo’s) als je genoeg tijd en budget zou hebben
+Als ik de tijd en alle resources had, zou ik het gaan testen met mensen in de klas zonder ze te laten kijken, mogelijk slechtzienden, blinden, etc.
 
+Mijn moeder werkt bij Visio en ik ga daar binnenkort met een klasgenoot kijken of ik daar eens echt kan ervaren met een screenreader en dergelijk hardware hoe dat precies gaat.
