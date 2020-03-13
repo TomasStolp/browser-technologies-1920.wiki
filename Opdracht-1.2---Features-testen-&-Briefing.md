@@ -7,11 +7,15 @@ Ik heb mijn PWA project onder de loep genomen omdat WAFS natuurlijk totaal clien
 ## Features
 
 ### Kleuren
-Qua contrast waren er geen errors als ik de site testte met ![Screenshot van contrast / kleur test](https://github.com/TomasS666/browser-technologies-1920/blob/master/images/checkmycolours-PWA.png)
+Qua contrast waren er geen errors als ik de site testte met [https://www.checkmycolours.com/](https://www.checkmycolours.com/) 
+
+![Screenshot van contrast / kleur test](https://github.com/TomasS666/browser-technologies-1920/blob/master/images/checkmycolours-PWA.png)
+
 ### Javascript uitzetten
-De core functionaliteit werkt zonder javascript.
+De core functionaliteit werkt zonder javascript. Ik ben begonnen met zoveel mogelijk server side te regelen. Tot op het punt dat ik binnenkort pre-rendered statische html ga serveren aan de gebruiker. Dus ik moet heel eerlijk zeggen dat er nog weinig client-side Javascript is. Alleen een progressive enhancement die ervoor zorgt dat als gebruikers een trage netwerkverbinding hebben en het lang duurt voor de afbeeldingen in worden geladen, er toch een soort loading skeleton aanwezig is die laat zien dat er wat aan zit te komen. Met Javascript haal ik die loading state er weer af als het document klaar is met laden.
 
 ### Localstorage uitzetten
+Localstorage gebruik ik nog niet. Later mogelijk om iets van cookie instellingen van de gebruiker op te slaan. Ik heb er net onderzoek naar gedaan voor dit vak en het is helemaal niet zo handig om daar bijvoorbeeld favoriete films in te willen proppen. Dit kan ook met cookies, sessions of het daadwerkelijk opslaan in een database.
 ### Custom Fonts
 ### Geen muis
 Navigatie zonder muis gaat lastig want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook.
