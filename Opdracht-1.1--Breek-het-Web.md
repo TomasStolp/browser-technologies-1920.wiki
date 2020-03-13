@@ -14,15 +14,14 @@ Wat gebeurt er als ik webstorage compleet uitschakel bij een aantal websites? Ho
 
 Ik heb geprobeerd om bij 9292 te kijken wat voor data zij verzamelen in de localstorage en hoe zich dat verhoudt tot session storage en cookie storage. Wat mij opviel is dat zij heel weinig met localstorage doen. Zij slaan bijv. de informatie op over geaccepteerde cookies en de configuratie van de cookies (bijv. alleen functioneel of dergelijke).
 
-
-
-
 ## Kleur uitzetten & kleurenblindheid instellen
 
 ## Tools
-Voor deze feature heb ik gekeken naar
+Voor deze feature heb ik gekeken naar de Colourblinding Chrome extension.
 
 ## Test 
 ### Tesla.com
+Bij Tesla, ja, je kunt niet meer zien wat voor kleur auto het is. Maar ik heb de kleuren bekeken door verschillende filters en uiteindelijk zonder kleur en ik moet zeggen dat het qua content nog best wel een oké contrast heeft. Verder heb ik geprobeerd om de website in checkmycolours.com te gooien, maar ik denk dat tesla dat niet zo tof vindt, er een andere bug is of dat het gewoon lang duurt maar ik heb de resultaten helaas nooit kunnen achterhalen.
+
 ### 9292
 9292 had een verrassende feature die ik niet eerder had gezien. Zij hebben namelijk bovenaan de pagina een knop die de contrast van alle elementen op de website vergroot. 
