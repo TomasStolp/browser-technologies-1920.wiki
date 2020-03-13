@@ -7,7 +7,7 @@ Ik heb mijn PWA project onder de loep genomen omdat WAFS natuurlijk totaal clien
 ## Features
 
 ### Kleuren
-Qua contrast waren er geen errors als ik de site testte met ![Screenshot van contrast / kleur test](../images/checkmycolours-PWA.png)
+Qua contrast waren er geen errors als ik de site testte met ![Screenshot van contrast / kleur test](https://github.com/TomasS666/browser-technologies-1920/blob/master/images/checkmycolours-PWA.png)
 ### Javascript uitzetten
 De core functionaliteit werkt zonder javascript.
 
