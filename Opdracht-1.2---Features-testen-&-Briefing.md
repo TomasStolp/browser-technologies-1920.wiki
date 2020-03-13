@@ -5,7 +5,7 @@ een beschrijving van alle features die je hebt getest
 Ik heb mijn PWA project onder de loep genomen omdat WAFS natuurlijk totaal client-side draait, dus daar gaan we al de mist in. En het Oba prototype wat ik samen met Ramon en Lennart heb gemaakt, draait nog niet in een web-omgeving omdat we bezig zijn geweest met de voice assistent.
 
 ## Features
-
+### 
 ### Kleuren
 Qua contrast waren er geen errors als ik de site testte met [https://www.checkmycolours.com/](https://www.checkmycolours.com/) 
 
@@ -21,13 +21,23 @@ Localstorage gebruik ik nog niet. Later mogelijk om iets van cookie instellingen
 Custom fonts gebruik ik niet en die ben ik ook niet van plan te gaan gebruiken.
 
 ### Geen muis
-Navigatie zonder muis gaat lastig want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
+Navigatie zonder muis gaat bij de meeste browsers best goed, op een paar na. Want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
 
-### een beschrijving van de Devices en browsers waar je op hebt getest
+### Beschrijving van de Devices en browsers waarop ik heb getest
+
 ### IE11
+#### Iets over CSS
+IE11 vindt CSS grid natuurlijk niet leuk. Dus daar zal ik iets voor moeten verzinnen. Gelukkig werkt de core wel, alleen is de layout een chaos geworden. Hier zal ik iets van fallbacks kunnen gebruiken of toch flexbox voor nu..
+
+Een groter probleem wat ik vorig jaar ook had en wat erg vervelend is: IE11 ondersteund geen custom CSS properties. Daarom werkt mijn mooie achtergrondkleur niet op de detailpagina en daardoor is de tekst niet te lezen omdat die wel wit is. Dus dan heb je toch een preprocessor nodig als je bijv. variabelen in je CSS zou willen gebruiken of je moet het doen met fallbacks. Maar dan voelt het bijna alsof het nut van een custom property een beetje wegvalt. Ik denk dat het dan ook een rotzooi wordt. Een betere oplossing zou zijn om een IE11 custom stylesheet paraat te hebben.
+
+#### Afbeeldingen uitzetten
+Ik had daar een mooie oplossing voor, maar die oplossing valt wel allemaal onder een grid container. En IE11 vindt CSS grid niet zo tof. Dus als ik een afbeelding uit de dom zou halen blijft de container daaromheen normaliter gewoon overeind staan. Bij IE11 stort het in elkaar.
+
 ### Safari 
 ### Firefox
 ### Chrome
+### Opera
 ### Edge
 
 ### Safari apple iPod touch iOS 6.1.3
