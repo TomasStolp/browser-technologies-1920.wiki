@@ -62,24 +62,15 @@ Ik heb nog geen cookies om te kunnen accepteren.
 #### Localstorage doet het niet
 
 ### Opera
-#### Muis / trackpad werkt niet?
-Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
-
-#### Slow 3G 
-#### Javascript uitzetten
-#### Cookies niet accepteren 
-Ik heb nog geen cookies om te kunnen accepteren.
-#### Localstorage doet het niet
+Ik had ergens het idee dat Opera totaal op zijn plaat zou gaan met mijn website. Maar die aanname kwam totaal niet overeen met de werkelijkheid. De layout werkte in principe gewoon zoals ik dat wilde.
 
 
 ### Devices
 ### Safari apple iPod touch iOS 6.1.3
-###
+Alles werkt, maar ik moet een verbeterslag maken in mijn CSS voor op zo'n klein klein klein device.
 
 ### Screenreader Windows
-
-#### Known bugs
-* Navigatie zonder muis gaat lastig want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook.
+De screenreader op windows las netjes de
 
 een beschrijving van de screenreader test
 beschrijf hoe je de problemen hebt opgelost, of hoe je dit zou oplossen (met todo’s) als je genoeg tijd en budget zou hebben
