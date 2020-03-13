@@ -25,6 +25,7 @@ Navigatie zonder muis gaat bij de meeste browsers best goed, op een paar na. Wan
 
 ### Beschrijving van de Devices en browsers waarop ik heb getest
 
+### Browsers
 ### IE11
 #### Iets over CSS
 IE11 vindt CSS grid natuurlijk niet leuk. Dus daar zal ik iets voor moeten verzinnen. Gelukkig werkt de core wel, alleen is de layout een chaos geworden. Hier zal ik iets van fallbacks kunnen gebruiken of toch flexbox voor nu..
@@ -35,11 +36,49 @@ Een groter probleem wat ik vorig jaar ook had en wat erg vervelend is: IE11 onde
 Ik had daar een mooie oplossing voor, maar die oplossing valt wel allemaal onder een grid container. En IE11 vindt CSS grid niet zo tof. Dus als ik een afbeelding uit de dom zou halen blijft de container daaromheen normaliter gewoon overeind staan. Bij IE11 stort het in elkaar.
 
 ### Safari 
-### Firefox
-### Chrome
-### Opera
-### Edge
 
+#### Muis / trackpad werkt niet?
+Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
+
+#### Slow 3G 
+#### Javascript uitzetten
+#### Cookies niet accepteren 
+Ik heb nog geen cookies om te kunnen accepteren.
+#### Localstorage doet het niet
+
+### Firefox
+#### Muis / trackpad werkt niet?
+Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
+
+#### Slow 3G 
+#### Javascript uitzetten
+#### Cookies niet accepteren 
+Ik heb nog geen cookies om te kunnen accepteren.
+#### Localstorage doet het niet
+
+### Chrome
+
+#### Muis / trackpad werkt niet?
+Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
+
+#### Slow 3G 
+#### Javascript uitzetten
+#### Cookies niet accepteren 
+Ik heb nog geen cookies om te kunnen accepteren.
+#### Localstorage doet het niet
+
+### Opera
+#### Muis / trackpad werkt niet?
+Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
+
+#### Slow 3G 
+#### Javascript uitzetten
+#### Cookies niet accepteren 
+Ik heb nog geen cookies om te kunnen accepteren.
+#### Localstorage doet het niet
+
+
+### Devices
 ### Safari apple iPod touch iOS 6.1.3
 ###
 
