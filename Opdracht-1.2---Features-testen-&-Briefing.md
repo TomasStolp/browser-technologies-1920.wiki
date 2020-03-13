@@ -16,16 +16,28 @@ De core functionaliteit werkt zonder javascript. Ik ben begonnen met zoveel moge
 
 ### Localstorage uitzetten
 Localstorage gebruik ik nog niet. Later mogelijk om iets van cookie instellingen van de gebruiker op te slaan. Ik heb er net onderzoek naar gedaan voor dit vak en het is helemaal niet zo handig om daar bijvoorbeeld favoriete films in te willen proppen. Dit kan ook met cookies, sessions of het daadwerkelijk opslaan in een database.
+
 ### Custom Fonts
+Custom fonts gebruik ik niet en die ben ik ook niet van plan te gaan gebruiken.
+
 ### Geen muis
-Navigatie zonder muis gaat lastig want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook.
-### 
+Navigatie zonder muis gaat lastig want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
 
 ### een beschrijving van de Devices en browsers waar je op hebt getest
-IE11
+### IE11
 ### Safari 
+### Firefox
+### Chrome
+### Edge
+
+### Safari apple iPod touch iOS 6.1.3
+###
+
+### Screenreader Windows
+
 #### Known bugs
 * Navigatie zonder muis gaat lastig want bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook.
 
 een beschrijving van de screenreader test
 beschrijf hoe je de problemen hebt opgelost, of hoe je dit zou oplossen (met todo’s) als je genoeg tijd en budget zou hebben
+
