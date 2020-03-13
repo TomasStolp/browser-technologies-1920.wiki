@@ -40,29 +40,23 @@ Ik had daar een mooie oplossing voor, maar die oplossing valt wel allemaal onder
 #### Muis / trackpad werkt niet?
 Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
 
-#### Slow 3G 
-#### Javascript uitzetten
-#### Cookies niet accepteren 
-Ik heb nog geen cookies om te kunnen accepteren.
-#### Localstorage doet het niet
-
 ### Firefox
 #### Muis / trackpad werkt niet?
 Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
 
-#### Slow 3G 
-#### Javascript uitzetten
-#### Cookies niet accepteren 
-Ik heb nog geen cookies om te kunnen accepteren.
-#### Localstorage doet het niet
-
 ### Chrome
 
 #### Muis / trackpad werkt niet?
-Bij Safari moet je het navigeren met tabs handmatig aanzetten... idem dito met Firefox maar dan alleen Firefox op een macbook. Helaas heb ik hier gewoon geen invloed op. Iemand anders had hetzelfde en we hebben nog geen oplossing omdat het echt in de browser lijkt te zitten.
+Het gaat aardig goed volgens mij. Maar ik meer onderzoek willen doen naar "Skip to meaningfull content". Want ik zou alsnog helemaal gek worden als zo'n screenreader echt alles gaat opnoemen. Ik moet zeggen dat het allemaal aardig gaat, maar het kan zeker beter. Alt tags en dergelijke heb ik toegevoegd. Ik maak voor waarschijnlijk 90% gebruik van semantische HTML. Alleen om een echt een experience neer te kunnen zetten voor iemand die blind, slechtziend of iets dergelijks is zou ik het echt moeten testen en nader moeten onderzoeken.
 
 #### Slow 3G 
+Met een trage verbinding heb ik het probleem dat mijn afbeeldingen allemaal verwijzen naar een externe source. De client moet dus alsnog voor elke afbeeldingen een get request doen onderwater. Nou heb ik een een soort preload skeleton layout gemaakt tegen image reflow en om de gebruiker feedback te geven over het feit dat er iets aan gaat komen.
+
+Dit ga ik nog verbeteren, maar andere vonden dit ook een best nette oplossing.
+
 #### Javascript uitzetten
+Als ik Javascript uitzet werkt alles nog, alleen ik kan de .loading class op mijn afbeeldingen er niet afhalen zodra de dom en of afbeeldingen geladen zijn. Nog geen ramp, want de afbeeldingen vallen over de animaties heen over het algemeen. Maar daar moet ik wel iets op gaan verzinnen.
+
 #### Cookies niet accepteren 
 Ik heb nog geen cookies om te kunnen accepteren.
 #### Localstorage doet het niet
